@@ -1,0 +1,11 @@
+{
+  "name": "abderrahmane-vercel-root",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "abdomess24-contact"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace abdomess24-contact"
+  }
+}
