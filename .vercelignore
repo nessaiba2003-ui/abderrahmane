@@ -1,0 +1,7 @@
+# The Vercel project is configured to build the standalone ABDOMESS 24 app.
+# Do not upload local/editor-only or generated content.
+.idea
+src
+abderrahmane.iml
+abdomess24-contact/node_modules
+abdomess24-contact/dist

@@ -28,3 +28,8 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+# Independent ABDOMESS 24 Vite project
+abdomess24-contact/node_modules/
+abdomess24-contact/dist/
+.vercel/
