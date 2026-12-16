@@ -6,6 +6,6 @@
     "abdomess24-contact"
   ],
   "scripts": {
-    "build": "npm run build --workspace abdomess24-contact"
+    "build": "cd abdomess24-contact && vite build --outDir ../dist"
   }
 }
